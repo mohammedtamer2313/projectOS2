@@ -1,13 +1,12 @@
   on:
      push:
-     branches:
-      - projectOS2    
+      branches: - projectOS2    
 
   jobs:
     build:
-      run-on: ubuntu-latest
+      runs-on: ubuntu-latest
 
-      stebs:
+      steps:
         - name: "printing path"
           run: pwd
         - name: "printing name"
