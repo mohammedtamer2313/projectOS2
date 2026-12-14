@@ -9,6 +9,6 @@ jobs:
 
     steps:
       - name: "printing files"
-        run: ls
+        run: lss
 
      
