@@ -1,1 +1,14 @@
+  on:
+     push:
+     branches:
+      - projectOS2    
 
+  jobs:
+    build:
+      run-on: ubuntu-latest
+
+      stebs:
+        - name: "printing path"
+          run: pwd
+        - name: "printing name"
+          run: echo maaloul
