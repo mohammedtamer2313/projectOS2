@@ -8,8 +8,7 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
-      - name: "printing path"
-        run: pwd
+      - name: "printing files"
+        run: ls
 
-      - name: "printing name"
-        run: echo maaloul
+     
