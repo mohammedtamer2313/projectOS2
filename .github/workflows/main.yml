@@ -8,16 +8,16 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
-      -  uses: actions/checkout@v3
-      -  name: "docker login"
-         run: docker login --username ${{ secrets.DOCKER_USERNAME}} --password ${{ secrets.DOCKER_TOKEN}}
+      - uses: actions/checkout@v4
+
+      - name: "docker login"
+        run: echo "${{ secrets.DOCKER_TOKEN }}" | docker login -u "${{ secrets.DOCKER_USERNAME }}" --password-stdin
 
       - name: "building image"
-        run: docker build -t ${{secrets.DOCKER_USERNAME}}/projectOS2 .
+        run: docker build -t ${{ secrets.DOCKER_USERNAME }}/projectOS2:latest .
 
-      - name: "push to docerhub"   
-        run: docker push ${{secrets.DOCKER_USERNAME}}/projectOS2
-
+      - name: "push to dockerhub"
+        run: docker push ${{ secrets.DOCKER_USERNAME }}/projectOS2:latest
      
 
 
