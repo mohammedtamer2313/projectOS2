@@ -1,6 +1,6 @@
   on:
      push:
-      branches: - projectOS2    
+      branches: - main    
 
   jobs:
     build:
